@@ -1,3 +1,5 @@
+```bash
+
 # Clone the fpinscala-tests repository somewhere local on your HDD
 
 seglo@bit:~/source
@@ -90,3 +92,5 @@ $ sbt test
 [info] 
 [info] Passed: Total 16, Failed 0, Errors 0, Passed 16
 [success] Total time: 9 s, completed Jun 15, 2015 10:35:41 PM
+
+```
